@@ -1,0 +1,10 @@
+1. Jump to beginning: gg
+2. Jump to end: G
+3. Search for word: use command "/vertical"
+4. Jump to line 50: use command ":50"
+5. Delete word under cursor: dw
+6. Delete from cursor to end of line: d$
+7. Undo last change: u
+8. Yank a line: yy
+9. Paste it below: p
+

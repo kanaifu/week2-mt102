@@ -1,0 +1,5 @@
+Commands used:
+1. :%s/TODO/IN_PROGRESS/g
+2. :s/DONE/COMPLETED/
+3. :g/database/d
+

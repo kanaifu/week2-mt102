@@ -1,0 +1,11 @@
+1. I did lessons 1-6.
+
+2. Three things I learned that suprised me:
+- The ability to combine operators (like c or d) with motions (like w or $).
+- The ability to add a number to an operator to multiply how many times it is performed, like d2w.
+- The matching bracket search with '%' was pretty cool!
+
+3. One thing I found confusing or difficult was navigating with 'hjkl'. I think I am too used to my regular arrow keys to get any benefit from navigating like that -- or at the very least, I definitely could not get used to those keys during the tutorial.
+
+
+

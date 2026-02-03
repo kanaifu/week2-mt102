@@ -1,0 +1,9 @@
+I took the settings provided in the "Week 2 Notes" .vimrc script, except 
+I removed the settings that disable the arrow keys (I like the arrow keys)
+and I also changed the line numbering to be absolute (and not relative to the
+cursor) and I also changed the color of the line numbers to be grey instead of
+yellow. 
+
+I think the most useful setting for me is the one that enables line numbering,
+because it will make navigating files much much easier.
+

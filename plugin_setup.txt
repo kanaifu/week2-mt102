@@ -1,0 +1,8 @@
+Screenshot is provided in fzf_working.png.
+
+I installed plugins using :PlugInstall.
+
+fzf allows me to "fuzzy search" my files when navigating directories. This 
+is very useful because fuzzy search is superior to regular search, as I just
+need to remember a key part of a file name and not the entire file name itself.
+

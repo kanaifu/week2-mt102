@@ -1,0 +1,7 @@
+I did the following:
+1. I wrote the line: `import sys; d=sys.stdin.read().split(','); print(f'Student: {d[0]}, Average: {sum(map(float, d[1:]))/3:.2f}')`
+2. Then I recorded that line into register p by doing `"py$`.
+3. Then I deleted that line using `dd`.
+4. Then on the first line I did qq, wrote `:.!python3 -c "^Rp"` and enter.
+5. Now this macro is saved in register q, so for every subsequent line I did `@q`. 
+

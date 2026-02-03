@@ -1,0 +1,3 @@
+Keystrokes: A(): <enter><tab>pass<Esc>ggidef <Esc>
+Count: 24
+
